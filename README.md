@@ -10,9 +10,9 @@ The code for these is private. Each link opens the story of the project.
 
 | | |
 | :-- | :-- |
-| <a href="https://ibahaaaldin.github.io/projects/hashtags/"><img src="https://ibahaaaldin.github.io/img/hashtags.webp" width="420" alt="Hashtags Studio home page"></a> | **[Hashtags Studio](https://ibahaaaldin.github.io/projects/hashtags/)**<br>A casting platform where companies post jobs, book talent and pay. I'm the only developer. More than 950 registered users as of November 2026. |
-| <a href="https://ibahaaaldin.github.io/projects/designers-puzzle/"><img src="https://ibahaaaldin.github.io/img/designers-puzzle.webp" width="420" alt="Designers Puzzle home page"></a> | **[Designers Puzzle](https://ibahaaaldin.github.io/projects/designers-puzzle/)**<br>A full rebuild with Next.js, TypeScript, Prisma, MySQL and Stripe. |
-| <a href="https://ibahaaaldin.github.io/projects/deluxe/"><img src="https://ibahaaaldin.github.io/img/deluxe.webp" width="420" alt="Deluxe Lubricants home page"></a> | **[Deluxe Lubricants](https://ibahaaaldin.github.io/projects/deluxe/)**<br>A product website in four languages that the company's team updates without touching code. I work there part-time. |
+| <a href="https://ibahaaaldin.github.io/projects/hashtags/"><img src="https://ibahaaaldin.github.io/img/hashtags-cover.webp" width="420" alt="A director's chair under a studio light"></a> | **[Hashtags Studio](https://ibahaaaldin.github.io/projects/hashtags/)**<br>A casting platform where companies post jobs, book talent and pay. I'm the only developer. More than 950 registered users as of November 2026. |
+| <a href="https://ibahaaaldin.github.io/projects/designers-puzzle/"><img src="https://ibahaaaldin.github.io/img/designers-puzzle-cover.webp" width="420" alt="A small living room built on puzzle pieces"></a> | **[Designers Puzzle](https://ibahaaaldin.github.io/projects/designers-puzzle/)**<br>A full rebuild with Next.js, TypeScript, Prisma, MySQL and Stripe. |
+| <a href="https://ibahaaaldin.github.io/projects/deluxe/"><img src="https://ibahaaaldin.github.io/img/deluxe-cover.webp" width="420" alt="Golden oil pouring over steel gears"></a> | **[Deluxe Lubricants](https://ibahaaaldin.github.io/projects/deluxe/)**<br>A product website in four languages that the company's team updates without touching code. I work there part-time. |
 
 ## Tools I made
 
